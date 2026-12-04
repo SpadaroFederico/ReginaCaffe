@@ -57,6 +57,32 @@ export const translations = {
       retry: "Riprova",
     },
 
+    monthlyBaguette: {
+      eyebrow:
+        "Novità del mese",
+
+      titleBefore:
+        "Scopri la baguette del mese di",
+
+      titleAfter:
+        "!",
+
+      description:
+        "Ogni mese una baguette nuova, pensata per accompagnare le serate in piazza. Disponibile solo per questo mese.",
+
+      ingredients:
+        "Ingredienti",
+
+      viewOnMenu:
+        "Vedi nel menu",
+
+      imageAlt:
+        "La baguette del mese di Regina Caffè",
+
+      slideLabel:
+        "Mostra foto",
+    },
+
     recommended: {
       titleLine1: "Da bere e",
       titleLine2: "condividere",
@@ -335,6 +361,9 @@ export const translations = {
       backToSuggestions:
         "Torna alla home",
 
+      newBadge:
+        "Novità",
+
       allergensEyebrow:
         "Informazioni utili",
 
@@ -441,6 +470,32 @@ export const translations = {
         "We couldn't load the upcoming dates. Please try again in a moment.",
 
       retry: "Try again",
+    },
+
+    monthlyBaguette: {
+      eyebrow:
+        "New this month",
+
+      titleBefore:
+        "Discover our baguette of the month for",
+
+      titleAfter:
+        "!",
+
+      description:
+        "A new baguette every month, made to go with your evenings in the square. Available this month only.",
+
+      ingredients:
+        "Ingredients",
+
+      viewOnMenu:
+        "View on menu",
+
+      imageAlt:
+        "Regina Caffè baguette of the month",
+
+      slideLabel:
+        "Show photo",
     },
 
     recommended: {
@@ -736,6 +791,9 @@ export const translations = {
       backToSuggestions:
         "Back to home",
 
+      newBadge:
+        "New",
+
       allergensEyebrow:
         "Useful information",
 
@@ -876,6 +934,32 @@ export const translations = {
 
       retry:
         "Réessayer",
+    },
+
+    monthlyBaguette: {
+      eyebrow:
+        "Nouveauté du mois",
+
+      titleBefore:
+        "Découvrez la baguette du mois de",
+
+      titleAfter:
+        " !",
+
+      description:
+        "Chaque mois une nouvelle baguette, pensée pour accompagner vos soirées sur la place. Disponible ce mois-ci seulement.",
+
+      ingredients:
+        "Ingrédients",
+
+      viewOnMenu:
+        "Voir sur la carte",
+
+      imageAlt:
+        "La baguette du mois de Regina Caffè",
+
+      slideLabel:
+        "Afficher la photo",
     },
 
     recommended: {
@@ -1177,6 +1261,9 @@ export const translations = {
 
       backToSuggestions:
         "Retour à l’accueil",
+
+      newBadge:
+        "Nouveau",
 
       allergensEyebrow:
         "Informations utiles",

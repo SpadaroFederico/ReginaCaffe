@@ -174,6 +174,16 @@ export default function Hero() {
           />
         </div>
 
+        {/*
+         * Logo in filigrana: su desktop (da lg)
+         * a destra ci sono le foto e il logo
+         * finirebbe dietro di loro, quindi lo
+         * nascondiamo (lg:hidden!, con il "!"
+         * perché la regola img { display: block }
+         * di index.css altrimenti vince). Resta su
+         * mobile e tablet, dove le foto non
+         * vengono mostrate.
+         */}
         <img
           src="/logo.svg"
           alt=""
@@ -196,6 +206,8 @@ export default function Hero() {
             md:right-[10%]
             md:top-[-0px]
             md:w-[280px]
+
+            lg:hidden!
 
             transition-[opacity,transform]
             duration-[1000ms]

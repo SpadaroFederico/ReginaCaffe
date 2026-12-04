@@ -189,3 +189,33 @@ footer[id] {
     animation: none;
   }
 }
+/*
+ * Etichetta "Novità" nel menu
+ * (baguette del mese).
+ *
+ * Si ingrandisce e rimpicciolisce in
+ * continuo, con un respiro lento per
+ * farsi notare senza essere fastidiosa.
+ * Con "riduci animazioni" resta ferma.
+ */
+@keyframes menu-new-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.16);
+  }
+}
+
+.menu-new-badge {
+  transform-origin: center;
+  animation: menu-new-pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-new-badge {
+    animation: none;
+  }
+}

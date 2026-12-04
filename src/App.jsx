@@ -11,6 +11,7 @@ import Hero from "./components/Hero";
 import NavTabs from "./components/NavTabs";
 
 import EventsSection from "./components/events/EventsSection";
+import MonthlyBaguetteSection from "./components/monthly-baguette/MonthlyBaguetteSection";
 import RecommendedSection from "./components/recommended/RecommendedSection";
 import OpeningHoursSection from "./components/hours/OpeningHoursSection";
 import BarSection from "./components/bar/BarSection";
@@ -54,6 +55,8 @@ function PublicSite() {
       <NavTabs />
 
       <EventsSection />
+
+      <MonthlyBaguetteSection />
 
       <RecommendedSection />
 

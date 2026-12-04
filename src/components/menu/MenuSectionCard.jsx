@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 
+import { useLanguage } from "../../i18n/LanguageContext";
 import { getLocalizedValue } from "../../i18n/localize";
 import {
   getContainerVariants,
@@ -111,6 +112,8 @@ function MenuItem({
   dense = false,
   itemVariants,
 }) {
+  const { t } = useLanguage();
+
   const name = getLocalizedValue(item.name, language);
 
   const description = getLocalizedValue(
@@ -162,6 +165,49 @@ function MenuItem({
         >
           {name}
         </h3>
+
+        {/*
+         * Etichetta "Novità": oggi la usa
+         * la baguette del mese (isNew in
+         * monthlyBaguette.js), ma vale per
+         * qualsiasi voce con isNew: true.
+         *
+         * L’animazione che la ingrandisce e
+         * rimpicciolisce in continuo è in
+         * index.css (menu-new-pulse) e si
+         * ferma con "riduci animazioni".
+         */}
+        {item.isNew && (
+          <span
+            className="
+              menu-new-badge
+
+              shrink-0
+              self-center
+
+              rounded-full
+              border
+              border-[#AD9060]
+
+              bg-[#2F2A21]
+
+              px-[8px]
+              py-[3px]
+
+              font-sans
+              text-[8px]
+              font-medium
+              uppercase
+              leading-none
+              tracking-[0.2em]
+              text-[#F3ECDE]
+
+              sm:text-[9px]
+            "
+          >
+            {t("menu.newBadge")}
+          </span>
+        )}
 
         {item.price && (
           <>

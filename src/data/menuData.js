@@ -37,6 +37,20 @@
  * la sitemap: cambiarlo cambia l'indirizzo.
  */
 
+import { getMonthlyBaguetteMenuItem } from "./monthlyBaguette.js";
+
+/*
+ * La baguette del mese non si scrive qui:
+ * arriva da monthlyBaguette.js e viene
+ * messa in cima alle baguette.
+ *
+ * Se è disattivata (enabled: false)
+ * la funzione restituisce null e la
+ * voce semplicemente non compare.
+ */
+const monthlyBaguetteItem =
+  getMonthlyBaguetteMenuItem();
+
 const l = (it, en, fr) => ({
   it,
   en,
@@ -120,6 +134,10 @@ const baguette = {
   groups: [
     {
       items: [
+        ...(monthlyBaguetteItem
+          ? [monthlyBaguetteItem]
+          : []),
+
         {
           name: "Barone",
           price: "€ 5",
